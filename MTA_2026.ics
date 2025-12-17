@@ -1,0 +1,135 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MTA//GooglePlain//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:MTA Basis 2026
+BEGIN:VEVENT
+UID:94122163-f918-4c8a-9e9d-27f6e8699ff3
+DTSTAMP:20251216T141042Z
+DTSTART;TZID=Europe/Berlin:20260409T180000
+DTEND;TZID=Europe/Berlin:20260409T214500
+SUMMARY:MTA Basis: Begrüßung und Einführung in den Lehrgang
+DESCRIPTION:𝐖𝐎𝐂𝐇𝐄𝐍𝐓𝐀𝐆: Donnerstag\n\n𝐓𝐇𝐄𝐌𝐀: Begrüßung und Einführung in den Lehrgang\n𝐀𝐔𝐒𝐁𝐈𝐋𝐃𝐄𝐑: KBM Aaron Och KBM\, Lutz Schneider\n𝐁𝐄𝐌𝐄𝐑𝐊𝐔𝐍𝐆: Schreibzeug mitbringen! Komplette PSA mitbringen!\n\n𝐓𝐇𝐄𝐌𝐀: Brennen und Löschen Löschgeräte\n𝐀𝐔𝐒𝐁𝐈𝐋𝐃𝐄𝐑: KBI Christian Schilder\, KBI Michael Kannengießer\, Holger Förtsch\, Christian Zapf\n𝐁𝐄𝐌𝐄𝐑𝐊𝐔𝐍𝐆: In Zivil kommen\, PSA im Fahrzeug lassen  (Schwarz-Weiß-Trennung)
+END:VEVENT
+BEGIN:VEVENT
+UID:09f31134-0705-4b8b-bd6d-8d0406f78e2e
+DTSTAMP:20251216T141042Z
+DTSTART;TZID=Europe/Berlin:20260414T183000
+DTEND;TZID=Europe/Berlin:20260414T213000
+SUMMARY:MTA Basis: Gerätekunde – persönliche Schutzausrüstung und erweiterte PSA
+DESCRIPTION:𝐖𝐎𝐂𝐇𝐄𝐍𝐓𝐀𝐆: Dienstag\n\n𝐓𝐇𝐄𝐌𝐀: Gerätekunde – persönliche Schutzausrüstung und erweiterte PSA\n𝐀𝐔𝐒𝐁𝐈𝐋𝐃𝐄𝐑: KBI Christian Schilder\, KBM Markus Witzgall\n𝐁𝐄𝐌𝐄𝐑𝐊𝐔𝐍𝐆: Schreibzeug mitbringen! Nur Theorie!\n\n𝐓𝐇𝐄𝐌𝐀: Verhalten im Einsatz und in der Öffentlichkeit\, Hygiene im Einsatz
+END:VEVENT
+BEGIN:VEVENT
+UID:701ab40e-1b62-4922-b2a7-571b2f9c5483
+DTSTAMP:20251216T141042Z
+DTSTART;TZID=Europe/Berlin:20260416T183000
+DTEND;TZID=Europe/Berlin:20260416T213000
+SUMMARY:MTA Basis: Fahrzeugkunde
+DESCRIPTION:𝐖𝐎𝐂𝐇𝐄𝐍𝐓𝐀𝐆: Donnerstag\n\n𝐓𝐇𝐄𝐌𝐀: Fahrzeugkunde\n𝐀𝐔𝐒𝐁𝐈𝐋𝐃𝐄𝐑: KBM Sebastian Dorsch\, Manuel Schirmer\, KBM Steffen Imhof\n𝐁𝐄𝐌𝐄𝐑𝐊𝐔𝐍𝐆: Schreibzeug mitbringen! Komplette PSA mitbringen!
+END:VEVENT
+BEGIN:VEVENT
+UID:0757a7f8-c9f9-474f-964d-c7ba602d4dbf
+DTSTAMP:20251216T141042Z
+DTSTART;TZID=Europe/Berlin:20260418T080000
+DTEND;TZID=Europe/Berlin:20260418T131500
+SUMMARY:MTA Basis: Gerätekunde – Geräte für die einfache und erweiterte Hilfeleistung\nGerätekunde – Absichern\, Beleuchtungs- und\nWarngeräte
+DESCRIPTION:𝐖𝐎𝐂𝐇𝐄𝐍𝐓𝐀𝐆: Samstag\n\n𝐓𝐇𝐄𝐌𝐀: Gerätekunde – Geräte für die einfache und erweiterte Hilfeleistung\nGerätekunde – Absichern\, Beleuchtungs- und\nWarngeräte\n𝐀𝐔𝐒𝐁𝐈𝐋𝐃𝐄𝐑: FF Lichtenfels / Main\n𝐁𝐄𝐌𝐄𝐑𝐊𝐔𝐍𝐆: Komplette PSA mitbringen! Lehrgangsort: FF Lif / Main Alte Reichsstraße 12\,\n96215 Lichtenfels
+END:VEVENT
+BEGIN:VEVENT
+UID:ad14d2d4-0c3f-47ff-af06-d759db4cd222
+DTSTAMP:20251216T141042Z
+DTSTART;TZID=Europe/Berlin:20260421T183000
+DTEND;TZID=Europe/Berlin:20260421T213000
+SUMMARY:MTA Basis: Knoten und Stiche
+DESCRIPTION:𝐖𝐎𝐂𝐇𝐄𝐍𝐓𝐀𝐆: Dienstag\n\n𝐓𝐇𝐄𝐌𝐀: Knoten und Stiche\n𝐀𝐔𝐒𝐁𝐈𝐋𝐃𝐄𝐑: KBM Alexander Klose\n𝐁𝐄𝐌𝐄𝐑𝐊𝐔𝐍𝐆: Komplette PSA mitbringen!\n\n𝐓𝐇𝐄𝐌𝐀: Halten\, Rückhalten und Selbstretten\n𝐀𝐔𝐒𝐁𝐈𝐋𝐃𝐄𝐑: Patrick Balik\, Nina Oeser\n𝐁𝐄𝐌𝐄𝐑𝐊𝐔𝐍𝐆: Nur Praxis!
+END:VEVENT
+BEGIN:VEVENT
+UID:2fe2c1a8-33c1-441e-a6c9-ef1acd974d3a
+DTSTAMP:20251216T141042Z
+DTSTART;TZID=Europe/Berlin:20260423T183000
+DTEND;TZID=Europe/Berlin:20260423T213000
+SUMMARY:MTA Basis: Rettungsgeräte Theorie Tragbare Leitern
+DESCRIPTION:𝐖𝐎𝐂𝐇𝐄𝐍𝐓𝐀𝐆: Donnerstag\n\n𝐓𝐇𝐄𝐌𝐀: Rettungsgeräte Theorie Tragbare Leitern\n𝐀𝐔𝐒𝐁𝐈𝐋𝐃𝐄𝐑: KBM Christian Kunstmann\, KBM Tobias Winterbauer\, Laura Heid\, Max Konrad\, Louis Schlottke\n𝐁𝐄𝐌𝐄𝐑𝐊𝐔𝐍𝐆: Komplette PSA mitbringen!
+END:VEVENT
+BEGIN:VEVENT
+UID:03e940ee-2254-4031-a79d-c30695a1aa75
+DTSTAMP:20251216T141042Z
+DTSTART;TZID=Europe/Berlin:20260425T080000
+DTEND;TZID=Europe/Berlin:20260425T170000
+SUMMARY:MTA Basis: Sprechfunker Digitalfunk\nELA muss vorhanden sein!
+DESCRIPTION:𝐖𝐎𝐂𝐇𝐄𝐍𝐓𝐀𝐆: Samstag\n\n𝐓𝐇𝐄𝐌𝐀: Sprechfunker Digitalfunk\nELA muss vorhanden sein!\n𝐀𝐔𝐒𝐁𝐈𝐋𝐃𝐄𝐑: KBM Markus Witzgall\, Ausbilder Funk\n𝐁𝐄𝐌𝐄𝐑𝐊𝐔𝐍𝐆: Muss nicht besucht werden\, wenn bereits vorhanden!\nSeparate Prüfung!!!!!
+END:VEVENT
+BEGIN:VEVENT
+UID:850f26d7-5d3f-4b1c-a326-4daf5102147e
+DTSTAMP:20251216T141042Z
+DTSTART;TZID=Europe/Berlin:20260428T183000
+DTEND;TZID=Europe/Berlin:20260428T203000
+SUMMARY:MTA Basis: Löschwasserversorgung
+DESCRIPTION:𝐖𝐎𝐂𝐇𝐄𝐍𝐓𝐀𝐆: Dienstag\n\n𝐓𝐇𝐄𝐌𝐀: Löschwasserversorgung\n𝐀𝐔𝐒𝐁𝐈𝐋𝐃𝐄𝐑: Daniel Domes\n𝐁𝐄𝐌𝐄𝐑𝐊𝐔𝐍𝐆: Schreibzeug mitbringen!\n\n𝐓𝐇𝐄𝐌𝐀: Löschen - Anwendung im Brandeinsatz\n𝐀𝐔𝐒𝐁𝐈𝐋𝐃𝐄𝐑: Maximilian Kraus\n𝐁𝐄𝐌𝐄𝐑𝐊𝐔𝐍𝐆: Nur Theorie!\n\n𝐓𝐇𝐄𝐌𝐀: Einheiten im Löscheinsatz - Theorie\n𝐀𝐔𝐒𝐁𝐈𝐋𝐃𝐄𝐑: Michael Oppel
+END:VEVENT
+BEGIN:VEVENT
+UID:142792b9-25a5-4d9f-82b2-95899f81e868
+DTSTAMP:20251216T141042Z
+DTSTART;TZID=Europe/Berlin:20260430T183000
+DTEND;TZID=Europe/Berlin:20260430T213000
+SUMMARY:MTA Basis: Gerätekunde – Armaturen\, Saugleitung\, Saug-und Druckschläuche\, Über-/ Unterflurhydranten und Schlauchbrücke mit Absicherung Handhabung von Hohl-/Strahlrohren
+DESCRIPTION:𝐖𝐎𝐂𝐇𝐄𝐍𝐓𝐀𝐆: Donnerstag\n\n𝐓𝐇𝐄𝐌𝐀: Gerätekunde – Armaturen\, Saugleitung\, Saug-und Druckschläuche\, Über-/ Unterflurhydranten und Schlauchbrücke mit Absicherung Handhabung von Hohl-/Strahlrohren\n𝐀𝐔𝐒𝐁𝐈𝐋𝐃𝐄𝐑: Marko Fischer\, Christoph Ebertz\, Daniel Ladegast\, KBM Johannes Lohneis\, Andreas Pratsch\, Holger Förtsch\n𝐁𝐄𝐌𝐄𝐑𝐊𝐔𝐍𝐆: Komplette PSA mitbringen! Nur Praxis!
+END:VEVENT
+BEGIN:VEVENT
+UID:2c47007d-60ad-47d7-94d2-534fe17ec124
+DTSTAMP:20251216T141042Z
+DTSTART;TZID=Europe/Berlin:20260504T183000
+DTEND;TZID=Europe/Berlin:20260504T213000
+SUMMARY:MTA Basis: Einheiten im Löscheinsatz - Praxis
+DESCRIPTION:𝐖𝐎𝐂𝐇𝐄𝐍𝐓𝐀𝐆: Montag\n\n𝐓𝐇𝐄𝐌𝐀: Einheiten im Löscheinsatz - Praxis\n𝐀𝐔𝐒𝐁𝐈𝐋𝐃𝐄𝐑: KBM Aaron Och\, Patrick Balik\, Thomas Schwarz\, Marco Weidner\, Holger Förtsch\n𝐁𝐄𝐌𝐄𝐑𝐊𝐔𝐍𝐆: Komplette PSA mitbringen! Nur Praxis!
+END:VEVENT
+BEGIN:VEVENT
+UID:32e86639-c4ed-41ef-a881-7e62cbb5e6ea
+DTSTAMP:20251216T141042Z
+DTSTART;TZID=Europe/Berlin:20260505T183000
+DTEND;TZID=Europe/Berlin:20260505T213000
+SUMMARY:MTA Basis: Erste Hilfe Ausbildung für MTA Teil 1
+DESCRIPTION:𝐖𝐎𝐂𝐇𝐄𝐍𝐓𝐀𝐆: Dienstag\n\n𝐓𝐇𝐄𝐌𝐀: Erste Hilfe Ausbildung für MTA Teil 1\n𝐀𝐔𝐒𝐁𝐈𝐋𝐃𝐄𝐑: Patrick Ray Och
+END:VEVENT
+BEGIN:VEVENT
+UID:2638e95c-1d91-4ca0-841e-9a1dfe9f52e5
+DTSTAMP:20251216T141042Z
+DTSTART;TZID=Europe/Berlin:20260507T183000
+DTEND;TZID=Europe/Berlin:20260507T213000
+SUMMARY:MTA Basis: Verhalten bei Gefahr
+DESCRIPTION:𝐖𝐎𝐂𝐇𝐄𝐍𝐓𝐀𝐆: Donnerstag\n\n𝐓𝐇𝐄𝐌𝐀: Verhalten bei Gefahr\n𝐀𝐔𝐒𝐁𝐈𝐋𝐃𝐄𝐑: KBI Oliver Schardt\, KBM Markus Witzgall\n𝐁𝐄𝐌𝐄𝐑𝐊𝐔𝐍𝐆: Schreibzeug mitbringen! Nur Theorie!
+END:VEVENT
+BEGIN:VEVENT
+UID:999700ec-c71e-4dca-acd4-9d946e4363c7
+DTSTAMP:20251216T141042Z
+DTSTART;TZID=Europe/Berlin:20260509T080000
+DTEND;TZID=Europe/Berlin:20260509T150000
+SUMMARY:MTA Basis: Einheiten im Hilfeleistungseinsatz
+DESCRIPTION:𝐖𝐎𝐂𝐇𝐄𝐍𝐓𝐀𝐆: Samstag\n\n𝐓𝐇𝐄𝐌𝐀: Einheiten im Hilfeleistungseinsatz\n𝐀𝐔𝐒𝐁𝐈𝐋𝐃𝐄𝐑: KBM Thomas Ruckdäschel\, KBM Markus Skotnica\, Bernd Schramm\, Ralf Scharlibbe\n𝐁𝐄𝐌𝐄𝐑𝐊𝐔𝐍𝐆: Komplette PSA mitbringen!
+END:VEVENT
+BEGIN:VEVENT
+UID:9681e517-6e32-4ace-b948-3ade460cded6
+DTSTAMP:20251216T141042Z
+DTSTART;TZID=Europe/Berlin:20260512T183000
+DTEND;TZID=Europe/Berlin:20260512T213000
+SUMMARY:MTA Basis: ABC-Einsatz – Gefahren\, Kennzeichnung und\nVerhalten im Einsatz
+DESCRIPTION:𝐖𝐎𝐂𝐇𝐄𝐍𝐓𝐀𝐆: Dienstag\n\n𝐓𝐇𝐄𝐌𝐀: ABC-Einsatz – Gefahren\, Kennzeichnung und\nVerhalten im Einsatz\n𝐀𝐔𝐒𝐁𝐈𝐋𝐃𝐄𝐑: KBI Oliver Schardt\, KBM Markus Witzgall\n𝐁𝐄𝐌𝐄𝐑𝐊𝐔𝐍𝐆: Schreibzeug mitbringen! Komplette PSA mitbringen!
+END:VEVENT
+BEGIN:VEVENT
+UID:2cc576a5-ab96-49d6-9bb6-8915472ccc2c
+DTSTAMP:20251216T141042Z
+DTSTART;TZID=Europe/Berlin:20260515T183000
+DTEND;TZID=Europe/Berlin:20260515T213000
+SUMMARY:MTA Basis: Physische und psychische Belastungen im Einsatz
+DESCRIPTION:𝐖𝐎𝐂𝐇𝐄𝐍𝐓𝐀𝐆: Freitag\n\n𝐓𝐇𝐄𝐌𝐀: Physische und psychische Belastungen im Einsatz\n𝐀𝐔𝐒𝐁𝐈𝐋𝐃𝐄𝐑: Clemens Grünbeck\, Simon Croner\n𝐁𝐄𝐌𝐄𝐑𝐊𝐔𝐍𝐆: Schreibzeug mitbringen! Nur Theorie!\n\n𝐓𝐇𝐄𝐌𝐀: Fahrzeugtechnik\nAlternative Antriebe\n𝐀𝐔𝐒𝐁𝐈𝐋𝐃𝐄𝐑: KBM Matthias Müller
+END:VEVENT
+BEGIN:VEVENT
+UID:bafb78d8-e4f5-449d-8099-ac3bb51ab847
+DTSTAMP:20251216T141042Z
+DTSTART;TZID=Europe/Berlin:20260516T080000
+DTEND;TZID=Europe/Berlin:20260516T120000
+SUMMARY:MTA Basis: Erste Hilfe Ausbildung für MTA Teil 2
+DESCRIPTION:𝐖𝐎𝐂𝐇𝐄𝐍𝐓𝐀𝐆: Samstag\n\n𝐓𝐇𝐄𝐌𝐀: Erste Hilfe Ausbildung für MTA Teil 2\n𝐀𝐔𝐒𝐁𝐈𝐋𝐃𝐄𝐑: Patrick Ray Och\n𝐁𝐄𝐌𝐄𝐑𝐊𝐔𝐍𝐆: Schreibzeug und Dienstbuch\nmitbringen!\nKomplette PSA mitbringen!\n\n𝐓𝐇𝐄𝐌𝐀: schriftliche Prüfung praktische Prüfung\n𝐀𝐔𝐒𝐁𝐈𝐋𝐃𝐄𝐑: KBM Aaron Och und weitere
+END:VEVENT
+END:VCALENDAR
